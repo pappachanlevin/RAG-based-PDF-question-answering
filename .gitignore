@@ -1,0 +1,19 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ChromaDB vector database
+data/vector_store/
+
+# macOS
+.DS_Store
